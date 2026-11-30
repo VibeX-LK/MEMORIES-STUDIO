@@ -18,3 +18,7 @@ Photo > Trace subject opens a large full-image editor. Use Points / refine, Free
 
 ## Test notes
 Chromium headless with page content injected: 10-photo desktop layout (1366×768), mobile width 390, timeline title/transition/delete actions, transition preview, freehand depth mask, local face detection on a sample, numeric start/end trim and 2.5 s trimmed clip, SD WebM export with two photos, keyboard navigation, right-click help. Folder writes were tested with mock directory handles, not a real Windows folder. Browser navigation and IndexedDB origin storage were blocked in this test environment, so real folder permission persistence and refresh auto-restore were not verified. Full HD MP4 and physical mobile-device export were not retested. Keep the tab visible during export.
+
+
+## V5 update
+Deploy all files in this ZIP to the root of the existing MEMORIES-STUDIO GitHub Pages repository. Social preview uses the supplied public URL and social-preview.jpg (1200 × 630); update absolute metadata URLs if hosted elsewhere. Messaging clients may cache prior previews and may not display every image. V5 supports separate text shadow, backdrop, fill, outline and clip appearance override; project format remains compatible with older versions. Template transitions shuffle on opening the gallery; existing per-clip overrides are preserved. The standalone HTML uses embedded favicon and same hosted social metadata; ZIP is needed for the social assets.
