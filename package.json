@@ -1,0 +1,1 @@
+{"name":"memories-studio-services","version":"7.0.0","private":true,"type":"module","scripts":{"start":"node stats-server.mjs"},"dependencies":{"nodemailer":"^7.0.0"}}
