@@ -28,3 +28,7 @@ Restored MEMORIES STUDIO wordmark and PHOTO MOTION LAB / VIBEX LK subtitle along
 - Export opens output settings before rendering; the Output tab remains.
 - Added 15 generated fast instrumental arrangements. Easy Mode lists all soundtracks independently of the Pro search.
 - Existing project schema and browser storage keys are retained.
+
+
+### V2.1 UI refinement
+Undo/Redo in header; independent Titles, Photo, Motion, Filters resets; 84px timeline clips; mobile library before preview and support in footer. Photo reset clears clip title overrides but retains depth masks/framing so region filters remain usable. Motion and filter resets apply across all clips. Version remains V2.1 and appears in footer.
