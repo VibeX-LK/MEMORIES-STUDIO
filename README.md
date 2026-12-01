@@ -17,3 +17,14 @@ After deployment, edit the two meta tags in index.html: `memories-stats-endpoint
 
 ## Verification / limits
 Chromium injected-page tests because file navigation is restricted in the test environment. Normal IndexedDB autosave on refresh requires a real file/HTTPS origin; verify on your devices. Browser-specific MP4 and mobile encoding support varies. Keep tab visible during rendering. See THIRD_PARTY_LICENSE.txt for the retained local detector license. Existing project schema remains compatible with optional V7 properties.
+
+
+### V7.2
+Restored MEMORIES STUDIO wordmark and PHOTO MOTION LAB / VIBEX LK subtitle alongside the app icon. No editor changes. Existing social-preview.png metadata retained.
+
+
+## V2.1 update
+- Settings undo/redo applies to the current media sequence; changing the media list starts a new settings history. Clear resets edits without deleting media. Save settings stores a reusable global preset locally; active project auto-save retains individual edits and custom audio. Custom audio is not included in the reusable preset.
+- Export opens output settings before rendering; the Output tab remains.
+- Added 15 generated fast instrumental arrangements. Easy Mode lists all soundtracks independently of the Pro search.
+- Existing project schema and browser storage keys are retained.
