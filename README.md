@@ -1,3 +1,10 @@
+MEMORIES STUDIO V2.1 – Mobile compatibility update
+
+Upload the contents of this folder to the existing GitHub Pages repository, replacing the older files. The mobile fullscreen fallback uses an in-page fullscreen overlay. Mobile Import Video opens a video-specific picker. Trimming now stores the original source file and the selected in/out points; only the selected range is rendered. Project files can therefore be larger. Previously trimmed project files are supported (start defaults to zero). MP4 H.264 is recommended; MOV/HEVC/WebM depend on your device decoder. No video transcoding at import. All original features and the under-60-second limit remain.
+
+Tests: Chromium mobile viewport 390px, 5s H.264 sample -> 1.0s start + 2.5s length, 480p WebM export; no JS page errors. Real iOS/Android and refresh persistence not tested.
+
+Previous documentation follows (older trimming details superseded):
 # MEMORIES STUDIO V7 — Photo Motion Lab
 
 Upload index.html, favicon.png, favicon.ico, social-preview.jpg and the remaining public assets to the root of your GitHub Pages repository. The editor works independently of the optional server. Use current Chrome or Edge for reliable export. The 60-second limit and editable .memories projects remain.
@@ -24,7 +31,7 @@ Restored MEMORIES STUDIO wordmark and PHOTO MOTION LAB / VIBEX LK subtitle along
 
 
 ## V2.1 update
-- Settings undo/redo applies to the current media sequence; changing the media list starts a new settings history. Clear resets edits without deleting media. Save settings stores a reusable global preset locally; active project auto-save retains individual edits and custom audio. Custom audio is not included in the reusable preset.
+- Settings undo/redo applies to the current media sequence; changing the media list starts a new settings history. Clear resets edits without deleting media. Active project auto-save retains individual edits and custom audio.
 - Export opens output settings before rendering; the Output tab remains.
 - Added 15 generated fast instrumental arrangements. Easy Mode lists all soundtracks independently of the Pro search.
 - Existing project schema and browser storage keys are retained.
@@ -32,3 +39,6 @@ Restored MEMORIES STUDIO wordmark and PHOTO MOTION LAB / VIBEX LK subtitle along
 
 ### V2.1 UI refinement
 Undo/Redo in header; independent Titles, Photo, Motion, Filters resets; 84px timeline clips; mobile library before preview and support in footer. Photo reset clears clip title overrides but retains depth masks/framing so region filters remain usable. Motion and filter resets apply across all clips. Version remains V2.1 and appears in footer.
+
+### V2.1 animation refinement
+Removed reusable settings preset controls (Save settings and Load saved). Header project Save, Open, automatic project storage, Undo/Redo and tab-specific Clear remain. Added Flip in, Glitch text and Vertical reveal animations to global and per-clip titles; all three use the same canvas renderer for preview and export.
