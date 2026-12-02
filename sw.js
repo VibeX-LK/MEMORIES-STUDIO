@@ -1,6 +1,6 @@
 // Scoped app-shell cache. Project media is never stored in Cache Storage.
-const CACHE = 'memories-studio-pwa-icons-r3-';
-const URLS = ["./", "./index.html", "./pwa.js", "./manifest.webmanifest", "./manifest.webmanifest?v=r3", "./favicon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-180.png", "./social-preview.png", "./preview/social-preview.png", "./brand-v21.png", "./editor-v21.js", "./favicon-r3.png", "./favicon.ico?v=r3", "./icons/memories-192-r3.png", "./icons/memories-512-r3.png", "./icons/memories-maskable-r3.png", "./icons/memories-apple-r3.png", "./social-preview-r3.jpg"].map(path => new URL(path, self.registration.scope).href);
+const CACHE = 'memories-studio-pwa-v22-unified-';
+const URLS = ["./", "./index.html", "./pwa.js", "./manifest.webmanifest", "./manifest.webmanifest?v=22", "./favicon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-180.png", "./social-preview.png", "./preview/social-preview.png", "./brand-v21.png", "./editor-v22.js", "./favicon-r3.png", "./favicon.ico?v=22", "./icons/memories-192-r3.png", "./icons/memories-512-r3.png", "./icons/memories-maskable-r3.png", "./icons/memories-apple-r3.png", "./social-preview-r3.jpg", "./social-preview.jpg", "./favicon.svg", "./favicon.ico"].map(path => new URL(path, self.registration.scope).href);
 const HOME = new URL('./', self.registration.scope).href;
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const NAME = CACHE + self.registration.scope;
