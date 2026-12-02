@@ -42,3 +42,15 @@ Undo/Redo in header; independent Titles, Photo, Motion, Filters resets; 84px tim
 
 ### V2.1 animation refinement
 Removed reusable settings preset controls (Save settings and Load saved). Header project Save, Open, automatic project storage, Undo/Redo and tab-specific Clear remain. Added Flip in, Glitch text and Vertical reveal animations to global and per-clip titles; all three use the same canvas renderer for preview and export.
+
+
+### V2.1 display patch
+- Desktop fullscreen fits the full canvas without stretching or clipping; mobile fullscreen remains unchanged.
+- Mobile header hides the local-save status message and keeps all six action buttons in one row. Autosave logic is unchanged.
+- Social preview uses the existing 1200 x 630 PNG at the absolute, query-free URL. Upload index.html and social-preview.png to the published GitHub Pages root (replace existing files). Verify https://vibex-lk.github.io/MEMORIES-STUDIO/social-preview.png opens publicly. For cached WhatsApp previews, try sharing https://vibex-lk.github.io/MEMORIES-STUDIO/?v=21fix after deployment. WhatsApp decides whether to show the preview.
+
+
+## Installable PWA (Free V2.1)
+Upload the CONTENTS of this folder to the existing GitHub Pages repository root, keeping `icons/` intact. HTTPS is required (localhost also works for testing). Chrome/Edge: Install app button or browser install menu. Android Chrome: Install app / Add to Home screen. iPhone Safari: Share > Add to Home Screen (Open as Web App if shown). Standalone mode removes browser chrome but does not force Windows maximize. Supported Chromium browsers may reuse the existing installed app window via launch_handler; this is not a universal single-instance lock. Initial online visit and successful cache installation are required for offline launch. Online statistics/contact require connectivity. Local storage and file export remain subject to browser/device restrictions. No native Android storage bridge is included in the PWA. Save projects as .memories backups. No automatic reload is forced; a new worker activates after old controlled windows close.
+
+When updating again, change the cache version in sw.js to a new unique value and upload all files together.
