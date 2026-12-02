@@ -1,3 +1,8 @@
+# MEMORIES STUDIO V2.1 — PWA icon and sharing update r3
+Upload contents to existing repository root (main branch) with folder paths preserved. Do not delete existing server/license files. The editor and pwa.js are unchanged. Existing manifest identity remains stable. All launcher icons use the original header logo artwork.
+
+After Pages deploys, open https://vibex-lk.github.io/MEMORIES-STUDIO/social-preview-r3.jpg directly. If it does not load, inspect Pages deployment and file paths. Test sharing https://vibex-lk.github.io/MEMORIES-STUDIO/?share=r3 in WhatsApp. Preview generation and cache are controlled by WhatsApp; no guarantee of refresh. Close all old app windows, reload online, and if the old icon persists, back up projects and reinstall the PWA without clearing site data.
+
 MEMORIES STUDIO V2.1 – Mobile compatibility update
 
 Upload the contents of this folder to the existing GitHub Pages repository, replacing the older files. The mobile fullscreen fallback uses an in-page fullscreen overlay. Mobile Import Video opens a video-specific picker. Trimming now stores the original source file and the selected in/out points; only the selected range is rendered. Project files can therefore be larger. Previously trimmed project files are supported (start defaults to zero). MP4 H.264 is recommended; MOV/HEVC/WebM depend on your device decoder. No video transcoding at import. All original features and the under-60-second limit remain.
