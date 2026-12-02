@@ -1,6 +1,6 @@
 // Scoped app-shell cache. Project media is never stored in Cache Storage.
-const CACHE = 'memories-studio-pwa-abf5c738d44b-';
-const URLS = ["./", "./index.html", "./pwa.js", "./manifest.webmanifest", "./favicon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-180.png", "./social-preview.png"].map(path => new URL(path, self.registration.scope).href);
+const CACHE = 'memories-studio-pwa-social-20261202-';
+const URLS = ["./", "./index.html", "./pwa.js", "./manifest.webmanifest", "./favicon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-180.png", "./social-preview.png", "./preview/social-preview.png", "./brand-v21.png", "./editor-v21.js"].map(path => new URL(path, self.registration.scope).href);
 const HOME = new URL('./', self.registration.scope).href;
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const NAME = CACHE + self.registration.scope;
